@@ -14,7 +14,7 @@
 				{
 					"type": "application",
 					"name": "rolldown",
-					"version": "1.3.2",
+					"version": "1.4.0",
 					"description": "Fast JavaScript/TypeScript bundler in Rust with Rollup-compatible API.",
 					"licenses": [
 						{
@@ -50,7 +50,7 @@
 				{
 					"type": "library",
 					"name": "rollup-plugin-sbom",
-					"version": "5.0.2",
+					"version": "5.0.4",
 					"author": "Jan Biasi",
 					"description": "A rollup, rolldown and vite plugin to generate SBOMs for your application",
 					"licenses": [
@@ -899,15 +899,15 @@
 			"type": "library",
 			"name": "ts-http-runtime",
 			"group": "@typespec",
-			"version": "0.3.10",
-			"bom-ref": "pkg:npm/%40typespec/ts-http-runtime@0.3.10",
-			"purl": "pkg:npm/%40typespec/ts-http-runtime@0.3.10"
+			"version": "0.3.11",
+			"bom-ref": "pkg:npm/%40typespec/ts-http-runtime@0.3.11",
+			"purl": "pkg:npm/%40typespec/ts-http-runtime@0.3.11"
 		},
 		{
 			"type": "library",
 			"name": "agent-base",
-			"version": "9.0.0",
-			"bom-ref": "pkg:npm/agent-base@9.0.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fagent-base",
+			"version": "7.1.4",
+			"bom-ref": "pkg:npm/agent-base@7.1.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fagent-base",
 			"author": "Nathan Rajlich",
 			"description": "Turn a function into an `http.Agent` instance",
 			"licenses": [
@@ -918,7 +918,7 @@
 					}
 				}
 			],
-			"purl": "pkg:npm/agent-base@9.0.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fagent-base",
+			"purl": "pkg:npm/agent-base@7.1.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fagent-base",
 			"externalReferences": [
 				{
 					"url": "https://github.com/TooTallNate/proxy-agents/issues",
@@ -939,7 +939,7 @@
 			"properties": [
 				{
 					"name": "cdx:npm:package:constraint:engine:node",
-					"value": ">= 20"
+					"value": ">= 14"
 				}
 			]
 		},
@@ -1019,8 +1019,8 @@
 		{
 			"type": "library",
 			"name": "brace-expansion",
-			"version": "5.0.13",
-			"bom-ref": "pkg:npm/brace-expansion@5.0.13?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjuliangruber%2Fbrace-expansion.git",
+			"version": "5.1.4",
+			"bom-ref": "pkg:npm/brace-expansion@5.1.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjuliangruber%2Fbrace-expansion.git",
 			"description": "Brace expansion as known from sh/bash",
 			"licenses": [
 				{
@@ -1030,7 +1030,7 @@
 					}
 				}
 			],
-			"purl": "pkg:npm/brace-expansion@5.0.13?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjuliangruber%2Fbrace-expansion.git",
+			"purl": "pkg:npm/brace-expansion@5.1.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjuliangruber%2Fbrace-expansion.git",
 			"externalReferences": [
 				{
 					"url": "https://github.com/juliangruber/brace-expansion/issues",
@@ -1166,8 +1166,8 @@
 		{
 			"type": "library",
 			"name": "http-proxy-agent",
-			"version": "9.1.0",
-			"bom-ref": "pkg:npm/http-proxy-agent@9.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fhttp-proxy-agent",
+			"version": "7.0.2",
+			"bom-ref": "pkg:npm/http-proxy-agent@7.0.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fhttp-proxy-agent",
 			"author": "Nathan Rajlich",
 			"description": "An HTTP(s) proxy `http.Agent` implementation for HTTP",
 			"licenses": [
@@ -1178,7 +1178,7 @@
 					}
 				}
 			],
-			"purl": "pkg:npm/http-proxy-agent@9.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fhttp-proxy-agent",
+			"purl": "pkg:npm/http-proxy-agent@7.0.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fhttp-proxy-agent",
 			"externalReferences": [
 				{
 					"url": "https://github.com/TooTallNate/proxy-agents/issues",
@@ -1199,15 +1199,15 @@
 			"properties": [
 				{
 					"name": "cdx:npm:package:constraint:engine:node",
-					"value": ">= 20"
+					"value": ">= 14"
 				}
 			]
 		},
 		{
 			"type": "library",
 			"name": "https-proxy-agent",
-			"version": "9.1.0",
-			"bom-ref": "pkg:npm/https-proxy-agent@9.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fhttps-proxy-agent",
+			"version": "7.0.6",
+			"bom-ref": "pkg:npm/https-proxy-agent@7.0.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fhttps-proxy-agent",
 			"author": "Nathan Rajlich",
 			"description": "An HTTP(s) proxy `http.Agent` implementation for HTTPS",
 			"licenses": [
@@ -1218,7 +1218,7 @@
 					}
 				}
 			],
-			"purl": "pkg:npm/https-proxy-agent@9.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fhttps-proxy-agent",
+			"purl": "pkg:npm/https-proxy-agent@7.0.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fhttps-proxy-agent",
 			"externalReferences": [
 				{
 					"url": "https://github.com/TooTallNate/proxy-agents/issues",
@@ -1239,7 +1239,7 @@
 			"properties": [
 				{
 					"name": "cdx:npm:package:constraint:engine:node",
-					"value": ">= 20"
+					"value": ">= 14"
 				}
 			]
 		},
@@ -1392,46 +1392,6 @@
 		},
 		{
 			"type": "library",
-			"name": "proxy-agent-negotiate",
-			"version": "1.1.0",
-			"bom-ref": "pkg:npm/proxy-agent-negotiate@1.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fnegotiate",
-			"author": "Nathan Rajlich",
-			"description": "Negotiate/SPNEGO proxy authentication for proxy-agents",
-			"licenses": [
-				{
-					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
-					}
-				}
-			],
-			"purl": "pkg:npm/proxy-agent-negotiate@1.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fnegotiate",
-			"externalReferences": [
-				{
-					"url": "https://github.com/TooTallNate/proxy-agents/issues",
-					"type": "issue-tracker",
-					"comment": "as detected from PackageJson property \"bugs.url\""
-				},
-				{
-					"url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/negotiate",
-					"type": "vcs",
-					"comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
-				},
-				{
-					"url": "https://github.com/TooTallNate/proxy-agents#readme",
-					"type": "website",
-					"comment": "as detected from PackageJson property \"homepage\""
-				}
-			],
-			"properties": [
-				{
-					"name": "cdx:npm:package:constraint:engine:node",
-					"value": ">= 20"
-				}
-			]
-		},
-		{
-			"type": "library",
 			"name": "semver",
 			"version": "7.8.6",
 			"bom-ref": "pkg:npm/semver@7.8.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fnpm%2Fnode-semver.git",
@@ -1547,8 +1507,8 @@
 		{
 			"type": "library",
 			"name": "undici",
-			"version": "6.29.1",
-			"bom-ref": "pkg:npm/undici@6.29.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fnodejs%2Fundici.git",
+			"version": "6.29.2",
+			"bom-ref": "pkg:npm/undici@6.29.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fnodejs%2Fundici.git",
 			"description": "An HTTP/1.1 client, written from scratch for Node.js",
 			"licenses": [
 				{
@@ -1558,7 +1518,7 @@
 					}
 				}
 			],
-			"purl": "pkg:npm/undici@6.29.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fnodejs%2Fundici.git",
+			"purl": "pkg:npm/undici@6.29.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fnodejs%2Fundici.git",
 			"externalReferences": [
 				{
 					"url": "https://github.com/nodejs/undici/issues",
@@ -1586,8 +1546,8 @@
 		{
 			"type": "library",
 			"name": "xml-naming",
-			"version": "0.3.0",
-			"bom-ref": "pkg:npm/xml-naming@0.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Fxml-naming.git",
+			"version": "0.3.1",
+			"bom-ref": "pkg:npm/xml-naming@0.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Fxml-naming.git",
 			"author": "Amit Gupta",
 			"description": "Validates XML name productions — Name, NCName, QName, NMToken, NMTokens — for XML 1.0 and 1.1",
 			"licenses": [
@@ -1598,7 +1558,7 @@
 					}
 				}
 			],
-			"purl": "pkg:npm/xml-naming@0.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Fxml-naming.git",
+			"purl": "pkg:npm/xml-naming@0.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Fxml-naming.git",
 			"externalReferences": [
 				{
 					"url": "https://github.com/NaturalIntelligence/xml-naming/issues",
@@ -1663,7 +1623,7 @@
 			"ref": "pkg:npm/%40actions/http-client@4.0.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Factions%2Ftoolkit.git%23packages%2Fhttp-client",
 			"dependsOn": [
 				"pkg:npm/tunnel@0.0.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fkoichik%2Fnode-tunnel.git",
-				"pkg:npm/undici@6.29.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fnodejs%2Fundici.git"
+				"pkg:npm/undici@6.29.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fnodejs%2Fundici.git"
 			]
 		},
 		{
@@ -1709,14 +1669,14 @@
 				"pkg:npm/%40azure/core-tracing@1.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAzure%2Fazure-sdk-for-js.git%23sdk%2Fcore%2Fcore-tracing",
 				"pkg:npm/%40azure/core-util@1.14.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAzure%2Fazure-sdk-for-js.git%23sdk%2Fcore%2Fcore-util",
 				"pkg:npm/%40azure/logger@1.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAzure%2Fazure-sdk-for-js.git%23sdk%2Fcore%2Flogger",
-				"pkg:npm/%40typespec/ts-http-runtime@0.3.10"
+				"pkg:npm/%40typespec/ts-http-runtime@0.3.11"
 			]
 		},
 		{
 			"ref": "pkg:npm/%40azure/core-rest-pipeline@1.25.1",
 			"dependsOn": [
 				"pkg:npm/%40azure/logger@1.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAzure%2Fazure-sdk-for-js.git%23sdk%2Fcore%2Flogger",
-				"pkg:npm/%40typespec/ts-http-runtime@0.3.10"
+				"pkg:npm/%40typespec/ts-http-runtime@0.3.11"
 			]
 		},
 		{
@@ -1726,7 +1686,7 @@
 			"ref": "pkg:npm/%40azure/core-util@1.14.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAzure%2Fazure-sdk-for-js.git%23sdk%2Fcore%2Fcore-util",
 			"dependsOn": [
 				"pkg:npm/%40azure/abort-controller@2.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAzure%2Fazure-sdk-for-js.git%23sdk%2Fcore%2Fabort-controller",
-				"pkg:npm/%40typespec/ts-http-runtime@0.3.10"
+				"pkg:npm/%40typespec/ts-http-runtime@0.3.11"
 			]
 		},
 		{
@@ -1738,7 +1698,7 @@
 		{
 			"ref": "pkg:npm/%40azure/logger@1.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAzure%2Fazure-sdk-for-js.git%23sdk%2Fcore%2Flogger",
 			"dependsOn": [
-				"pkg:npm/%40typespec/ts-http-runtime@0.3.10"
+				"pkg:npm/%40typespec/ts-http-runtime@0.3.11"
 			]
 		},
 		{
@@ -1779,14 +1739,14 @@
 			"ref": "pkg:npm/%40protobuf-ts/runtime@2.11.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ftimostamm%2Fprotobuf-ts.git%23packages%2Fruntime"
 		},
 		{
-			"ref": "pkg:npm/%40typespec/ts-http-runtime@0.3.10",
+			"ref": "pkg:npm/%40typespec/ts-http-runtime@0.3.11",
 			"dependsOn": [
-				"pkg:npm/http-proxy-agent@9.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fhttp-proxy-agent",
-				"pkg:npm/https-proxy-agent@9.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fhttps-proxy-agent"
+				"pkg:npm/http-proxy-agent@7.0.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fhttp-proxy-agent",
+				"pkg:npm/https-proxy-agent@7.0.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fhttps-proxy-agent"
 			]
 		},
 		{
-			"ref": "pkg:npm/agent-base@9.0.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fagent-base"
+			"ref": "pkg:npm/agent-base@7.1.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fagent-base"
 		},
 		{
 			"ref": "pkg:npm/anynum@1.0.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Fanynum.git"
@@ -1795,7 +1755,7 @@
 			"ref": "pkg:npm/balanced-match@4.0.4?vcs_url=git%3A%2F%2Fgithub.com%2Fjuliangruber%2Fbalanced-match.git"
 		},
 		{
-			"ref": "pkg:npm/brace-expansion@5.0.13?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjuliangruber%2Fbrace-expansion.git",
+			"ref": "pkg:npm/brace-expansion@5.1.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjuliangruber%2Fbrace-expansion.git",
 			"dependsOn": [
 				"pkg:npm/balanced-match@4.0.4?vcs_url=git%3A%2F%2Fgithub.com%2Fjuliangruber%2Fbalanced-match.git"
 			]
@@ -1810,7 +1770,7 @@
 			"ref": "pkg:npm/fast-xml-builder@1.3.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Ffast-xml-builder.git",
 			"dependsOn": [
 				"pkg:npm/path-expression-matcher@1.6.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Fpath-expression-matcher.git",
-				"pkg:npm/xml-naming@0.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Fxml-naming.git"
+				"pkg:npm/xml-naming@0.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Fxml-naming.git"
 			]
 		},
 		{
@@ -1821,23 +1781,21 @@
 				"pkg:npm/is-unsafe@2.0.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Fis-unsafe.git",
 				"pkg:npm/path-expression-matcher@1.6.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Fpath-expression-matcher.git",
 				"pkg:npm/strnum@2.5.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Fstrnum.git",
-				"pkg:npm/xml-naming@0.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Fxml-naming.git"
+				"pkg:npm/xml-naming@0.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Fxml-naming.git"
 			]
 		},
 		{
-			"ref": "pkg:npm/http-proxy-agent@9.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fhttp-proxy-agent",
+			"ref": "pkg:npm/http-proxy-agent@7.0.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fhttp-proxy-agent",
 			"dependsOn": [
-				"pkg:npm/agent-base@9.0.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fagent-base",
-				"pkg:npm/debug@4.4.3?vcs_url=git%3A%2F%2Fgithub.com%2Fdebug-js%2Fdebug.git",
-				"pkg:npm/proxy-agent-negotiate@1.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fnegotiate"
+				"pkg:npm/agent-base@7.1.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fagent-base",
+				"pkg:npm/debug@4.4.3?vcs_url=git%3A%2F%2Fgithub.com%2Fdebug-js%2Fdebug.git"
 			]
 		},
 		{
-			"ref": "pkg:npm/https-proxy-agent@9.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fhttps-proxy-agent",
+			"ref": "pkg:npm/https-proxy-agent@7.0.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fhttps-proxy-agent",
 			"dependsOn": [
-				"pkg:npm/agent-base@9.0.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fagent-base",
-				"pkg:npm/debug@4.4.3?vcs_url=git%3A%2F%2Fgithub.com%2Fdebug-js%2Fdebug.git",
-				"pkg:npm/proxy-agent-negotiate@1.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fnegotiate"
+				"pkg:npm/agent-base@7.1.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fagent-base",
+				"pkg:npm/debug@4.4.3?vcs_url=git%3A%2F%2Fgithub.com%2Fdebug-js%2Fdebug.git"
 			]
 		},
 		{
@@ -1846,7 +1804,7 @@
 		{
 			"ref": "pkg:npm/minimatch@10.2.6?vcs_url=git%2Bssh%3A%2F%2Fgit%40github.com%2Fisaacs%2Fminimatch.git",
 			"dependsOn": [
-				"pkg:npm/brace-expansion@5.0.13?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjuliangruber%2Fbrace-expansion.git"
+				"pkg:npm/brace-expansion@5.1.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjuliangruber%2Fbrace-expansion.git"
 			]
 		},
 		{
@@ -1854,9 +1812,6 @@
 		},
 		{
 			"ref": "pkg:npm/path-expression-matcher@1.6.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Fpath-expression-matcher.git"
-		},
-		{
-			"ref": "pkg:npm/proxy-agent-negotiate@1.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git%23packages%2Fnegotiate"
 		},
 		{
 			"ref": "pkg:npm/semver@7.8.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fnpm%2Fnode-semver.git"
@@ -1880,10 +1835,10 @@
 			"ref": "pkg:npm/tunnel@0.0.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fkoichik%2Fnode-tunnel.git"
 		},
 		{
-			"ref": "pkg:npm/undici@6.29.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fnodejs%2Fundici.git"
+			"ref": "pkg:npm/undici@6.29.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fnodejs%2Fundici.git"
 		},
 		{
-			"ref": "pkg:npm/xml-naming@0.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Fxml-naming.git"
+			"ref": "pkg:npm/xml-naming@0.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FNaturalIntelligence%2Fxml-naming.git"
 		}
 	]
 }
