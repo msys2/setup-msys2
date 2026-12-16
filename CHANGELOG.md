@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.35.0
+
+- Update base distribution to [20261216](https://github.com/msys2/msys2-installer/releases/tag/2026-12-16). [[#684](https://github.com/msys2/setup-msys2/pull/684)]
+- Update dependencies
+
 ## 2.34.0
 
 - Update base distribution to [20261120](https://github.com/msys2/msys2-installer/releases/tag/2026-11-20). [[#677](https://github.com/msys2/setup-msys2/pull/677)]
