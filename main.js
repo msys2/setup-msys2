@@ -457,8 +457,7 @@ async function run() {
       return;
     }
 
-    const pathDir = path.join(tmp_dir, 'setup-msys2');
-    await io.mkdirP(pathDir);
+    const pathDir = await fs.promises.mkdtemp(path.join(tmp_dir, 'setup-msys2-'));
     writeWrapper(msysRootDir, input.msystem, input.pathtype, pathDir, 'msys2.cmd');
     core.addPath(pathDir);
 
