@@ -10,9 +10,9 @@ import assert from 'node:assert/strict';
 import process from 'node:process';
 import { hashPath } from './src/fs-hash.js';
 
-const INSTALLER_VERSION = '2026-11-20';
+const INSTALLER_VERSION = '2026-12-16';
 const INSTALLER_URL = `https://github.com/msys2/msys2-installer/releases/download/${INSTALLER_VERSION}/msys2-base-x86_64-${INSTALLER_VERSION.replace(/-/g, '')}.sfx.exe`;
-const INSTALLER_CHECKSUM = '4f6dadfdb2c9be5fc1938e30b635cb72bb4344c35e8b6fd225bc3250fcab5897';
+const INSTALLER_CHECKSUM = 'a05733f07e50a41649316ed7d850f50ecaf1750b2a1bfba3fd31f9d9dfe41024';
 // see https://github.com/msys2/setup-msys2/issues/61
 const INSTALL_CACHE_ENABLED = false;
 const CACHE_FLUSH_COUNTER = 0;
